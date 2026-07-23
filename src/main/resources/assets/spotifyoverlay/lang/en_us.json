@@ -1,0 +1,7 @@
+{
+  "key.categories.spotifyoverlay.spotify": "SpotifyOverlay",
+  "key.spotifyoverlay.next_song": "Next Song",
+  "key.spotifyoverlay.previous_song": "Previous Song"
+  "key.spotifyoverlay.volume_up": "Volume Up"
+  "key.spotifyoverlay.volume_down": "Volume Down"
+}
